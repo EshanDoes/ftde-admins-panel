@@ -13,6 +13,7 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
+    --middleground: #8a8a8a;
     --foreground: #ededed;
   }
 }
@@ -28,4 +29,12 @@ body {
   font-family: DD-thin;
   font-size: 32px;
   text-rendering: pixelated;
+  image-rendering: pixelated;
+}
+
+.hoverable{
+  cursor: pointer;
+}
+.hoverable:hover{
+  color: var(--middleground)
 }
