@@ -6,7 +6,7 @@ export default function Home(){
     const [selectedContact, setSelectedContact] = useState(0)
 
     function ContactList(){
-      const contactList = currentContacts.map(func => <p key={func.id}><span className="inline-flex hoverable" onClick={() => openContact(func.id)}>{func.email} ― {func.subject}</span> <img className="w-8 h-8 inline-flex hoverable" onClick={() => deleteContact(func.id, func.email)} src="/trash.png" /></p>)
+      const contactList = currentContacts.map(func => <p key={func.id} className="text-pretty"><span className="inline-flex hoverable" onClick={() => openContact(func.id)}>{func.email} ― {func.subject}</span> <img className="w-8 h-8 inline-flex hoverable" onClick={() => deleteContact(func.id, func.email)} src="/trash.png" /></p>)
         return <div className="w-2/5 h-4/5 left-1/10 absolute outline-4 outline-foreground p-4 overflow-x-hidden overflow-y-auto">{contactList}</div>
     }
     function CurrentContact(){
@@ -19,7 +19,7 @@ export default function Home(){
         <p>Subject: {openedContact.subject}</p>
         <p>ID: {openedContact.id}</p>
         <br />
-        <p className="whitespace-pre-line">{openedContact.message}</p>
+        <p className="whitespace-pre-line text-pretty">{openedContact.message}</p>
       </div>)
     }
 

@@ -37,7 +37,7 @@ export default async function handler(req, res) {
         newRequests = []
       }
       newRequests = newRequests.filter(function(item) {
-        return ((item.id !== id) && (item.email !== email))
+        return (!((item.id == id) && (item.email == email)))
       })
       console.log(newRequests)
 
