@@ -2,7 +2,6 @@ import { useRef, useEffect, useState } from 'react';
 
 export default function Home(){
     const [currentContacts, setCurrentContacts] = useState([])
-    const [contactsShown, setContactsShown] = useState(false)
     const [selectedContact, setSelectedContact] = useState(0)
 
     function ContactList(){
@@ -70,6 +69,10 @@ export default function Home(){
         }
     }
 
-    return <>{contactsShown ? <><ContactList /><CurrentContact /></> : <button onClick={getContacts} className="hoverable"><p>Get Contacts</p></button>}</>
+    return (<>
+      <style></style>
+      <button onClick={getContacts} className="hoverable absolute justify-self-end align-self-flex-end bottom-[3%] left-[50%] transform-[translate-x(50%)]"><p>Get Contacts</p></button>
+      <ContactList /><CurrentContact />
+    </>)
 }
 
